@@ -1,0 +1,28 @@
+# cowrie-analyze configuration
+# Copy to ~/.config/cowrie-analyze.toml (or ./cowrie-analyze.toml) and adjust.
+# Command-line options always win over this file.
+
+# Where Cowrie writes its JSON logs (the * also matches rotated files)
+log_pattern = "/home/cowrie/my-honeypot/var/log/cowrie/cowrie.json*"
+
+# Where Cowrie stores captured files (named by their SHA-256)
+downloads_dir = "/home/cowrie/my-honeypot/var/lib/cowrie/downloads"
+
+# Your own IPs or networks (e.g. the ones you tested from), ignored everywhere.
+# Example values from the documentation ranges; replace with yours.
+exclude_ips = [
+    # "203.0.113.10",
+    # "198.51.100.0/24",
+]
+
+# How many items each list shows by default
+top = 10
+
+# Cache for --enrich lookups (GeoIP, AbuseIPDB, VirusTotal)
+cache_file = "~/.cache/cowrie-analyze/enrich.json"
+cache_ttl_days = 7
+
+# API keys are NOT read from this file on purpose. Set them as environment
+# variables so they never end up in Git:
+#   export ABUSEIPDB_API_KEY="..."
+#   export VT_API_KEY="..."
