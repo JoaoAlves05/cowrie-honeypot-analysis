@@ -19,8 +19,8 @@ Chronological log of decisions, problems and fixes. Findings are published separ
 - Confirmed that automatic security updates (`unattended-upgrades`) are enabled.
 
 ### Issues
-- The admin port timed out from eduroam but was reachable from Azure Cloud Shell, so the university network blocks uncommon outbound ports.
-- **Decision:** keep the non-standard admin port and use mobile data when on eduroam. Moving admin SSH to 443 would add exposure and log noise for convenience only.
+- The admin port timed out from one network but was reachable from Azure Cloud Shell, which isolated the cause to outbound port filtering on the client side rather than the VM or its firewall.
+- **Decision:** keep the non-standard admin port. Moving admin SSH to 443 would add exposure and log noise for convenience only.
 
 ## 2026-12-18 – Cowrie deployment
 
