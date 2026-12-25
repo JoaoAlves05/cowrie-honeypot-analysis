@@ -2,7 +2,7 @@
 
 Deployment, hardening and analysis of an internet-facing SSH/Telnet honeypot, built to study real-world automated attacks and to practise threat analysis and incident response workflows.
 
-**Status:** data collection in progress (since December 2026). Findings will be published in [`report/`](report/) once the collection period ends.
+**Status:** data collection in progress (since December 2026). Findings will be published in this repository once the collection period ends.
 
 ## Overview
 
@@ -54,4 +54,5 @@ Deployment, hardening and analysis of an internet-facing SSH/Telnet honeypot, bu
 - [x] `cowrie-analyze` v1.0: summary, investigation, campaigns, IOC export, HTML report
 - [ ] `cowrie-analyze` v1.1: similarity-based campaign grouping and decoding of obfuscated commands
 - [ ] Enrichment and static malware triage
+- [ ] Detection rules (YARA and Sigma)
 - [ ] Final report and write-up
