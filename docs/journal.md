@@ -26,7 +26,7 @@ Chronological log of decisions, problems and fixes. Findings are published separ
 
 - Installed Cowrie with `pip` in a Python virtual environment, under a dedicated `cowrie` user with no password and no `sudo` rights.
 - Exposed SSH (22) and Telnet (23) through `authbind`, so the service never needs root privileges.
-- Set a fake hostname (`srv-web01`). Note: Cowrie's emulated filesystem identifies as Debian, while the host runs Ubuntu.
+- Set a fake hostname. Note: Cowrie's emulated filesystem identifies as Debian, while the host runs Ubuntu.
 - Configured automatic start after reboot with a `@reboot` cron entry, verified with a real reboot.
 - Validated the deployment by connecting to it myself. The test source IP is excluded from all analysis.
 - Observation: my SSH client automatically offered a public key to the honeypot before password authentication, and Cowrie logged it. Connecting to an unknown server can disclose client identity.
